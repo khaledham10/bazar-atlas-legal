@@ -1,111 +1,103 @@
 ---
-title: Privacy Policy
+title: Privacy policy
 ---
 
-# Privacy Policy — Bazar Atlas
+# Privacy policy — Bazar Atlas
 
-*Last updated: December 10, 2026* · [Version française](privacy-policy.md) (reference version)
+*Last updated: December 12, 2026* · [Version française](privacy-policy.md)
 
 ## 1. Who we are
 
-**Bazar Atlas** is a **personal, non-commercial portfolio project** developed by the owner of
-the GitHub account [khaledham10](https://github.com/khaledham10). Bazar Atlas is a **fictional**
+**Bazar Atlas** is a **personal, non-commercial portfolio project**, developed by the owner of the
+GitHub account [khaledham10](https://github.com/khaledham10). Bazar Atlas is a **fictional**
 shop: no product is sold and no real order is processed.
 
-The project uses the WhatsApp Business Platform (WhatsApp Cloud API, provided by Meta) to receive
-messages on a test number, in order to demonstrate a customer-service agent.
+The project provides a **complaint chat platform**: you open a complaint about a (fictional)
+order and send messages and files to a customer service agent.
 
 The data controller is the project's developer, reachable as described in
 [section 10](#10-contact).
 
 ## 2. Data we collect
 
-When you write to the project's WhatsApp number, Meta sends us:
-
 | Data | Example |
 |---|---|
-| Your WhatsApp phone number | `33612345678` |
-| Your WhatsApp profile name | the one you set in WhatsApp |
-| Your message content | text; for a voice note, photo, video or document: its type and its Meta identifier |
-| Technical data | message identifier and timestamp, delivery status (sent, delivered, read) |
+| The number of the order concerned | `BA-2026-000301` |
+| Your first and last name, if you enter them to find your order | used for the search, not sent with your messages |
+| The content of your messages | text, voice notes, photos, videos, documents |
+| Technical data | identifier and sending date of each message |
 
-We collect **no** other data: no cookies, no trackers, no payment data, no location (unless you
-send a location in a message yourself).
-
-At this stage, media files (voice notes, photos, videos) are **not downloaded**: only their
-identifier is received.
+We collect **no** other data: no phone number, no cookies, no trackers, no payment data, no
+location.
 
 ## 3. Why we use this data
 
-- **Receive and handle your message** as part of the demonstration (for example a question
-  about tracking a fictional order).
-- **Secure the service**: check that each message really comes from Meta, detect abuse.
-- **Test and improve** the demonstration agent.
+- **Handle your complaint** as part of the demonstration.
+- **Secure the service**: check that each message really comes from the platform.
+- **Test and improve** the demonstration agent, for example by replaying conversations.
 
-Your data is **never sold**, nor used for advertising or marketing.
+Your data is **never sold** nor used for advertising or marketing.
 
 ## 4. Artificial intelligence
 
-Received messages may be processed by an **automated agent using artificial intelligence**. When
-the project replies automatically, it will state that the reply comes from an AI. No decision
-with real legal or financial effect is made: the shop is fictional.
+Your messages and files may be processed by an **automated agent using artificial intelligence**
+(reading text and images, transcribing voice notes). When the project replies automatically, it
+will be stated that the reply comes from an AI. No decision with a real legal or financial effect
+is made: the shop is fictional.
 
 ## 5. Legal basis
 
-- **Your request**: you choose to write to the project's number; processing serves to answer it.
-- **Legitimate interest**: security of the service (verifying message origin, preventing abuse).
+- **Your request**: you choose to open a complaint; processing serves to answer it.
+- **Legitimate interest**: security of the service and improvement of the demonstration.
 
 ## 6. Where your data is hosted and who can access it
 
 | Recipient | Role | Location |
 |---|---|---|
-| **Meta Platforms** (WhatsApp) | carries messages between you and the project | see [WhatsApp's policy](https://www.whatsapp.com/legal/privacy-policy-eea) |
-| **Google Cloud** | hosts the service that receives messages | European Union (`europe-west1`, Belgium) |
+| **Google Cloud** | receives messages and stores files | European Union (`europe-west1` region, Belgium) |
 | The project's developer | administers the service | — |
 
-Nobody else has access to your data.
+No one else has access to your data.
 
 ## 7. Retention
 
-| Data | Retention |
+| Data | Duration |
 |---|---|
-| Received messages awaiting processing | **7 days** at most, then automatically deleted |
-| Technical logs (message identifier, type, status, errors — **without** content, number or name) | **30 days** |
+| Files you send (voice notes, photos, videos, documents), stored by order number | **1 year**, then deleted automatically |
+| Messages awaiting processing | **7 days** at most |
+| Technical logs (message identifier, type, errors — **without** content) | **30 days** |
 
-If the project were to keep conversations longer (for example to evaluate the agent's quality),
-this policy would be updated **before** such retention starts, with the exact duration.
+Any longer retention would be announced here **before** it applies.
 
 ## 8. Your rights
 
-Under the GDPR, you may request **access** to your data, its **rectification** or **erasure**,
-**object** to its processing or request its **restriction**.
+Under the GDPR, you may ask to **access**, **rectify** or **erase** your data, **object** to its
+processing or ask for its **restriction**.
 
-You may also lodge a complaint with the **CNIL** ([www.cnil.fr](https://www.cnil.fr)) or the
+You may also lodge a complaint with the **CNIL** ([www.cnil.fr](https://www.cnil.fr)) or with the
 data protection authority of your country.
 
 ## 9. Data deletion
 
-To request deletion of all data about you:
-
-1. Open a request on the project's
-   [Issues page](https://github.com/khaledham10/bazar-atlas-legal/issues/new?title=Data%20deletion%20request)
+1. Open a request on the
+   [project's Issues page](https://github.com/khaledham10/bazar-atlas-legal/issues/new?title=Data%20deletion%20request)
    titled "Data deletion request".
 2. **Do not include any personal data** in the request (it is public): a private contact method
-   will be offered in reply to verify your number.
+   will be offered in reply to verify the order concerned.
 3. Your data is deleted within **30 days** at most after verification, and the deletion is
    confirmed to you.
 
-You can also simply stop writing to the number: without new messages, your data disappears on
-its own according to the durations in [section 7](#7-retention).
+Without any request, your data disappears on its own according to the durations in
+[section 7](#7-retention).
 
 ## 10. Contact
 
 For any question about this policy or your data:
 [open an issue](https://github.com/khaledham10/bazar-atlas-legal/issues/new) on the project's
-repository, **without including personal data**.
+repository, **without including any personal data**.
 
 ## 11. Changes
 
-This policy may change as the project evolves. The last update date is shown at the top of the
-page; the full change history is visible on
+This policy may change with the project. The last update date is shown at the top of the page;
+the full history of changes is visible on
 [GitHub](https://github.com/khaledham10/bazar-atlas-legal/commits/main/privacy-policy-en.md).
