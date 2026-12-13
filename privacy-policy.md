@@ -4,7 +4,7 @@ title: Politique de confidentialité
 
 # Politique de confidentialité — Bazar Atlas
 
-*Dernière mise à jour : 12 décembre 2026* · [English version](privacy-policy-en.md)
+*Dernière mise à jour : 13 décembre 2026* · [English version](privacy-policy-en.md)
 
 ## 1. Qui sommes-nous
 
@@ -54,7 +54,7 @@ effet juridique ou financier réel n'est prise : la boutique est fictive.
 
 | Destinataire | Rôle | Localisation |
 |---|---|---|
-| **Google Cloud** | reçoit les messages et conserve les fichiers | Union européenne (région `europe-west1`, Belgique) |
+| **Google Cloud** | reçoit et conserve les messages et les fichiers | Union européenne (région `europe-west1`, Belgique) |
 | Le développeur du projet | administre le service | — |
 
 Personne d'autre n'a accès à vos données.
@@ -64,6 +64,7 @@ Personne d'autre n'a accès à vos données.
 | Donnée | Durée |
 |---|---|
 | Fichiers envoyés (vocaux, photos, vidéos, documents), rangés par n° de commande | **1 an**, puis supprimés automatiquement |
+| Historique de la réclamation (messages, légendes, statut d'envoi) | **1 an**, puis supprimé automatiquement |
 | Messages en attente de traitement | **7 jours** au plus |
 | Journaux techniques (identifiant de message, type, erreurs — **sans** contenu) | **30 jours** |
 

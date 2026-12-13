@@ -4,7 +4,7 @@ title: Privacy policy
 
 # Privacy policy — Bazar Atlas
 
-*Last updated: December 12, 2026* · [Version française](privacy-policy.md)
+*Last updated: December 13, 2026* · [Version française](privacy-policy.md)
 
 ## 1. Who we are
 
@@ -54,7 +54,7 @@ is made: the shop is fictional.
 
 | Recipient | Role | Location |
 |---|---|---|
-| **Google Cloud** | receives messages and stores files | European Union (`europe-west1` region, Belgium) |
+| **Google Cloud** | receives and stores messages and files | European Union (`europe-west1` region, Belgium) |
 | The project's developer | administers the service | — |
 
 No one else has access to your data.
@@ -64,6 +64,7 @@ No one else has access to your data.
 | Data | Duration |
 |---|---|
 | Files you send (voice notes, photos, videos, documents), stored by order number | **1 year**, then deleted automatically |
+| Claim history (messages, captions, sending status) | **1 year**, then deleted automatically |
 | Messages awaiting processing | **7 days** at most |
 | Technical logs (message identifier, type, errors — **without** content) | **30 days** |
 
