@@ -4,7 +4,7 @@ title: Privacy policy
 
 # Privacy policy — Bazar Atlas
 
-*Last updated: December 13, 2026* · [Version française](privacy-policy.md)
+*Last updated: December 14, 2026* · [Version française](privacy-policy.md)
 
 ## 1. Who we are
 
@@ -55,6 +55,7 @@ is made: the shop is fictional.
 | Recipient | Role | Location |
 |---|---|---|
 | **Google Cloud** | receives and stores messages and files | European Union (`europe-west1` region, Belgium) |
+| **LangSmith** (LangChain) | keeps the agent's technical traces, which include message content and its analysis, to monitor how it works | United States |
 | The project's developer | administers the service | — |
 
 No one else has access to your data.
@@ -67,6 +68,8 @@ No one else has access to your data.
 | Claim history (messages, captions, sending status) | **1 year**, then deleted automatically |
 | Messages awaiting processing | **7 days** at most |
 | Technical logs (message identifier, type, errors — **without** content) | **30 days** |
+| Claim record and analysis of each message | **1 year**, then deleted automatically |
+| Agent technical traces at LangSmith (**with** content) | **14 days** |
 
 Any longer retention would be announced here **before** it applies.
 

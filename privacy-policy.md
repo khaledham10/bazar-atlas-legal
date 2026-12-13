@@ -4,7 +4,7 @@ title: Politique de confidentialité
 
 # Politique de confidentialité — Bazar Atlas
 
-*Dernière mise à jour : 13 décembre 2026* · [English version](privacy-policy-en.md)
+*Dernière mise à jour : 14 décembre 2026* · [English version](privacy-policy-en.md)
 
 ## 1. Qui sommes-nous
 
@@ -55,6 +55,7 @@ effet juridique ou financier réel n'est prise : la boutique est fictive.
 | Destinataire | Rôle | Localisation |
 |---|---|---|
 | **Google Cloud** | reçoit et conserve les messages et les fichiers | Union européenne (région `europe-west1`, Belgique) |
+| **LangSmith** (LangChain) | conserve les traces techniques de l'agent, qui contiennent le contenu des messages et leur analyse, pour en suivre le fonctionnement | États-Unis |
 | Le développeur du projet | administre le service | — |
 
 Personne d'autre n'a accès à vos données.
@@ -67,6 +68,8 @@ Personne d'autre n'a accès à vos données.
 | Historique de la réclamation (messages, légendes, statut d'envoi) | **1 an**, puis supprimé automatiquement |
 | Messages en attente de traitement | **7 jours** au plus |
 | Journaux techniques (identifiant de message, type, erreurs — **sans** contenu) | **30 jours** |
+| Fiche de la réclamation et analyse de chaque message | **1 an**, puis supprimées automatiquement |
+| Traces techniques de l'agent chez LangSmith (**avec** contenu) | **14 jours** |
 
 Toute durée plus longue serait annoncée ici **avant** d'être appliquée.
 
